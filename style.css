@@ -1,0 +1,63 @@
+
+/* MAIN PAGE */
+
+body {
+    background-color: #151515;
+    color: white;
+    font-family: monospace;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+/* GAME TITLE */
+
+h1 {
+    color: #f5c542;
+    font-size: 36px;
+    letter-spacing: 5px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #aaaaaa;
+    font-size: 16px;
+    letter-spacing: 4px;
+}
+
+/* GAME CONTAINER */
+
+#game {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+}
+
+/* BUTTONS */
+
+button {
+    background-color: #f5c542;
+    color: #151515;
+    border: none;
+    padding: 12px 25px;
+    font-family: monospace;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffe17a;
+}
+
+/* MOBILE SUPPORT */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
